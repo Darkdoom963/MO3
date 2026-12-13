@@ -1,0 +1,250 @@
+Python 3.13.3, scipy 1.18.1 (HiGHS 1.12.0), numpy 2.5.5
+Вариант V=17, seed=10030, n=15, p=3
+Running HiGHS 1.12.0 (git hash: 4f96ee8): Copyright (c) 2025 HiGHS under MIT licence terms
+MIP has 241 rows; 240 cols; 690 nonzeros; 15 integer variables (15 binary)
+Coefficient ranges:
+  Matrix  [1e+00, 1e+00]
+  Cost    [8e+01, 1e+04]
+  Bound   [1e+00, 1e+00]
+  RHS     [1e+00, 3e+00]
+Presolving model
+241 rows, 240 cols, 690 nonzeros  0s
+241 rows, 240 cols, 690 nonzeros  0s
+Presolve reductions: rows 241(-0); columns 240(-0); nonzeros 690(-0) - Not reduced
+
+Solving MIP model with:
+   241 rows
+   240 cols (15 binary, 0 integer, 0 implied int., 225 continuous, 0 domain fixed)
+   690 nonzeros
+
+Src: B => Branching; C => Central rounding; F => Feasibility pump; H => Heuristic;
+     I => Shifting; J => Feasibility jump; L => Sub-MIP; P => Empty MIP; R => Randomized rounding;
+     S => Solve LP; T => Evaluate node; U => Unbounded; X => User solution; Y => HiGHS solution;
+     Z => ZI Round; l => Trivial lower; p => Trivial point; u => Trivial upper; z => Trivial zero
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+ J       0       0         0   0.00%   -inf            38155.450363       Large        0      0      0         0     0.0s
+ T       0       0         0   0.00%   0               13445.165232     100.00%        0      0      0        80     0.0s
+         1       0         1 100.00%   13445.165232    13445.165232       0.00%        0      0      0        80     0.0s
+
+Solving report
+  Status            Optimal
+  Primal bound      13445.1652317
+  Dual bound        13445.1652317
+  Gap               0% (tolerance: 0%)
+  P-D integral      0.00447702407837
+  Solution status   feasible
+                    13445.1652317 (objective)
+                    0 (bound viol.)
+                    0 (int. viol.)
+                    0 (row viol.)
+  Timing            0.03
+  Max sub-MIP depth 0
+  Nodes             1
+  Repair LPs        0
+  LP iterations     80
+                    0 (strong br.)
+                    0 (separation)
+                    0 (heuristics)
+[base] LP: status=0 (optimal: найден оптимум, доказанный солвером (в пределах mip_rel_gap)); obj=13445.1652; time=0.011s; nodes=None; mip_gap=None; dual_bound=None
+[base] MILP: status=0 (optimal: найден оптимум, доказанный солвером (в пределах mip_rel_gap)); obj=13445.1652; time=0.038s; nodes=1; mip_gap=0.0; dual_bound=13445.16523170941
+[base] проверка: all_ok=True; цель пересчитана=13445.1652; цель по ближайшему открытому=13445.1652
+    OK  границы 0<=x,y<=1 (значение 1.00e+00)
+    OK  y целочисленны (значение 0.00e+00)
+    OK  каждый клиент обслужен: sum_j x_ij = 1 (значение 0.00e+00)
+    OK  связка x_ij <= y_j (значение -0.00e+00)
+    OK  ровно p пунктов: sum y = p (значение 0.00e+00)
+    OK  закрытые кандидаты не используются (значение 0.00e+00)
+    OK  цель пересчитана = цель солвера (значение 0.00e+00)
+[deficit] LP: status=0 (optimal: найден оптимум, доказанный солвером (в пределах mip_rel_gap)); obj=19923.3345; time=0.007s; nodes=None; mip_gap=None; dual_bound=None
+[deficit] MILP: status=0 (optimal: найден оптимум, доказанный солвером (в пределах mip_rel_gap)); obj=19923.3345; time=0.019s; nodes=1; mip_gap=0.0; dual_bound=19923.334488640532
+[deficit] проверка: all_ok=True; цель пересчитана=19923.3345; цель по ближайшему открытому=19923.3345
+    OK  границы 0<=x,y<=1 (значение 1.00e+00)
+    OK  y целочисленны (значение 0.00e+00)
+    OK  каждый клиент обслужен: sum_j x_ij = 1 (значение 0.00e+00)
+    OK  связка x_ij <= y_j (значение 0.00e+00)
+    OK  ровно p пунктов: sum y = p (значение 0.00e+00)
+    OK  закрытые кандидаты не используются (значение 0.00e+00)
+    OK  цель пересчитана = цель солвера (значение 3.64e-12)
+[stress] LP: status=0 (optimal: найден оптимум, доказанный солвером (в пределах mip_rel_gap)); obj=26596.3628; time=0.007s; nodes=None; mip_gap=None; dual_bound=None
+[stress] MILP: status=0 (optimal: найден оптимум, доказанный солвером (в пределах mip_rel_gap)); obj=26596.3628; time=0.017s; nodes=1; mip_gap=0.0; dual_bound=26596.36280871702
+[stress] проверка: all_ok=True; цель пересчитана=26596.3628; цель по ближайшему открытому=26596.3628
+    OK  границы 0<=x,y<=1 (значение 1.00e+00)
+    OK  y целочисленны (значение 0.00e+00)
+    OK  каждый клиент обслужен: sum_j x_ij = 1 (значение 0.00e+00)
+    OK  связка x_ij <= y_j (значение -0.00e+00)
+    OK  ровно p пунктов: sum y = p (значение 0.00e+00)
+    OK  закрытые кандидаты не используются (значение 0.00e+00)
+    OK  цель пересчитана = цель солвера (значение 0.00e+00)
+[scale n=20 strong] LP: status=0 (optimal: найден оптимум, доказанный солвером (в пределах mip_rel_gap)); obj=15471.1209; time=0.008s; nodes=None; mip_gap=None; dual_bound=None
+[scale n=20 strong] MILP: status=0 (optimal: найден оптимум, доказанный солвером (в пределах mip_rel_gap)); obj=15471.1209; time=0.020s; nodes=1; mip_gap=0.0; dual_bound=15471.12091072464
+[scale n=20 strong] проверка: all_ok=True; цель пересчитана=15471.1209; цель по ближайшему открытому=15471.1209
+    OK  границы 0<=x,y<=1 (значение 1.00e+00)
+    OK  y целочисленны (значение 0.00e+00)
+    OK  каждый клиент обслужен: sum_j x_ij = 1 (значение 0.00e+00)
+    OK  связка x_ij <= y_j (значение 0.00e+00)
+    OK  ровно p пунктов: sum y = p (значение 0.00e+00)
+    OK  закрытые кандидаты не используются (значение 0.00e+00)
+    OK  цель пересчитана = цель солвера (значение 0.00e+00)
+[scale n=20 agg] LP: status=0 (optimal: найден оптимум, доказанный солвером (в пределах mip_rel_gap)); obj=0.0000; time=0.006s; nodes=None; mip_gap=None; dual_bound=None
+[scale n=20 agg] MILP: status=0 (optimal: найден оптимум, доказанный солвером (в пределах mip_rel_gap)); obj=15471.1209; time=0.107s; nodes=1; mip_gap=0.0; dual_bound=15471.120910724638
+[scale n=20 agg] проверка: all_ok=True; цель пересчитана=15471.1209; цель по ближайшему открытому=15471.1209
+    OK  границы 0<=x,y<=1 (значение 1.00e+00)
+    OK  y целочисленны (значение 0.00e+00)
+    OK  каждый клиент обслужен: sum_j x_ij = 1 (значение 2.22e-16)
+    OK  связка x_ij <= y_j (значение 0.00e+00)
+    OK  ровно p пунктов: sum y = p (значение 0.00e+00)
+    OK  закрытые кандидаты не используются (значение 0.00e+00)
+    OK  цель пересчитана = цель солвера (значение 1.82e-12)
+[scale n=50 strong] LP: status=0 (optimal: найден оптимум, доказанный солвером (в пределах mip_rel_gap)); obj=22404.1365; time=0.042s; nodes=None; mip_gap=None; dual_bound=None
+[scale n=50 strong] MILP: status=0 (optimal: найден оптимум, доказанный солвером (в пределах mip_rel_gap)); obj=22406.9883; time=0.199s; nodes=1; mip_gap=0.0; dual_bound=22406.988335763042
+[scale n=50 strong] проверка: all_ok=True; цель пересчитана=22406.9883; цель по ближайшему открытому=22406.9883
+    OK  границы 0<=x,y<=1 (значение 1.00e+00)
+    OK  y целочисленны (значение 0.00e+00)
+    OK  каждый клиент обслужен: sum_j x_ij = 1 (значение 0.00e+00)
+    OK  связка x_ij <= y_j (значение 0.00e+00)
+    OK  ровно p пунктов: sum y = p (значение 0.00e+00)
+    OK  закрытые кандидаты не используются (значение 0.00e+00)
+    OK  цель пересчитана = цель солвера (значение 0.00e+00)
+Running HiGHS 1.12.0 (git hash: 4f96ee8): Copyright (c) 2025 HiGHS under MIT licence terms
+MIP has 101 rows; 2550 cols; 5100 nonzeros; 50 integer variables (50 binary)
+Coefficient ranges:
+  Matrix  [1e+00, 5e+01]
+  Cost    [3e+01, 1e+04]
+  Bound   [1e+00, 1e+00]
+  RHS     [1e+00, 1e+01]
+Presolving model
+101 rows, 2550 cols, 5100 nonzeros  0s
+101 rows, 2550 cols, 5100 nonzeros  0s
+Presolve reductions: rows 101(-0); columns 2550(-0); nonzeros 5100(-0) - Not reduced
+
+Solving MIP model with:
+   101 rows
+   2550 cols (50 binary, 0 integer, 0 implied int., 2500 continuous, 0 domain fixed)
+   5100 nonzeros
+
+Src: B => Branching; C => Central rounding; F => Feasibility pump; H => Heuristic;
+     I => Shifting; J => Feasibility jump; L => Sub-MIP; P => Empty MIP; R => Randomized rounding;
+     S => Solve LP; T => Evaluate node; U => Unbounded; X => User solution; Y => HiGHS solution;
+     Z => ZI Round; l => Trivial lower; p => Trivial point; u => Trivial upper; z => Trivial zero
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+ J       0       0         0   0.00%   -inf            133683.301997      Large        0      0      0         0     0.0s
+ R       0       0         0   0.00%   0               37922.76692      100.00%        0      0      0        92     0.1s
+ L       0       0         0   0.00%   22360.610146    22406.988336       0.21%      805    221      0       423     0.5s
+         1       0         1 100.00%   22406.988336    22406.988336       0.00%      817    224      0      1908     0.5s
+
+Solving report
+  Status            Optimal
+  Primal bound      22406.9883358
+  Dual bound        22406.9883358
+  Gap               0% (tolerance: 0%)
+  P-D integral      0.211778030126
+  Solution status   feasible
+                    22406.9883358 (objective)
+                    0 (bound viol.)
+                    0 (int. viol.)
+                    0 (row viol.)
+  Timing            0.52
+  Max sub-MIP depth 3
+  Nodes             1
+  Repair LPs        0
+  LP iterations     1908
+                    0 (strong br.)
+                    335 (separation)
+                    1481 (heuristics)
+[scale n=50 agg] LP: status=0 (optimal: найден оптимум, доказанный солвером (в пределах mip_rel_gap)); obj=0.0000; time=0.022s; nodes=None; mip_gap=None; dual_bound=None
+[scale n=50 agg] MILP: status=0 (optimal: найден оптимум, доказанный солвером (в пределах mip_rel_gap)); obj=22406.9883; time=0.544s; nodes=1; mip_gap=0.0; dual_bound=22406.988335763042
+[scale n=50 agg] проверка: all_ok=True; цель пересчитана=22406.9883; цель по ближайшему открытому=22406.9883
+    OK  границы 0<=x,y<=1 (значение 1.00e+00)
+    OK  y целочисленны (значение 0.00e+00)
+    OK  каждый клиент обслужен: sum_j x_ij = 1 (значение 0.00e+00)
+    OK  связка x_ij <= y_j (значение 0.00e+00)
+    OK  ровно p пунктов: sum y = p (значение 0.00e+00)
+    OK  закрытые кандидаты не используются (значение 0.00e+00)
+    OK  цель пересчитана = цель солвера (значение 0.00e+00)
+[scale n=100 strong] LP: status=0 (optimal: найден оптимум, доказанный солвером (в пределах mip_rel_gap)); obj=33224.9537; time=0.170s; nodes=None; mip_gap=None; dual_bound=None
+[scale n=100 strong] MILP: status=0 (optimal: найден оптимум, доказанный солвером (в пределах mip_rel_gap)); obj=33224.9537; time=0.446s; nodes=1; mip_gap=0.0; dual_bound=33224.95368207789
+[scale n=100 strong] проверка: all_ok=True; цель пересчитана=33224.9537; цель по ближайшему открытому=33224.9537
+    OK  границы 0<=x,y<=1 (значение 1.00e+00)
+    OK  y целочисленны (значение 0.00e+00)
+    OK  каждый клиент обслужен: sum_j x_ij = 1 (значение 0.00e+00)
+    OK  связка x_ij <= y_j (значение 0.00e+00)
+    OK  ровно p пунктов: sum y = p (значение 0.00e+00)
+    OK  закрытые кандидаты не используются (значение 0.00e+00)
+    OK  цель пересчитана = цель солвера (значение 0.00e+00)
+[scale n=100 agg] LP: status=0 (optimal: найден оптимум, доказанный солвером (в пределах mip_rel_gap)); obj=0.0000; time=0.084s; nodes=None; mip_gap=None; dual_bound=None
+[scale n=100 agg] MILP: status=0 (optimal: найден оптимум, доказанный солвером (в пределах mip_rel_gap)); obj=33224.9537; time=1.415s; nodes=1; mip_gap=0.0; dual_bound=33224.95368207789
+[scale n=100 agg] проверка: all_ok=True; цель пересчитана=33224.9537; цель по ближайшему открытому=33224.9537
+    OK  границы 0<=x,y<=1 (значение 1.00e+00)
+    OK  y целочисленны (значение 0.00e+00)
+    OK  каждый клиент обслужен: sum_j x_ij = 1 (значение 0.00e+00)
+    OK  связка x_ij <= y_j (значение 0.00e+00)
+    OK  ровно p пунктов: sum y = p (значение 0.00e+00)
+    OK  закрытые кандидаты не используются (значение 0.00e+00)
+    OK  цель пересчитана = цель солвера (значение 0.00e+00)
+[scale n=150 strong] LP: status=0 (optimal: найден оптимум, доказанный солвером (в пределах mip_rel_gap)); obj=38828.3778; time=0.361s; nodes=None; mip_gap=None; dual_bound=None
+[scale n=150 strong] MILP: status=0 (optimal: найден оптимум, доказанный солвером (в пределах mip_rel_gap)); obj=38828.3778; time=0.976s; nodes=1; mip_gap=0.0; dual_bound=38828.37775996458
+[scale n=150 strong] проверка: all_ok=True; цель пересчитана=38828.3778; цель по ближайшему открытому=38828.3778
+    OK  границы 0<=x,y<=1 (значение 1.00e+00)
+    OK  y целочисленны (значение 0.00e+00)
+    OK  каждый клиент обслужен: sum_j x_ij = 1 (значение 0.00e+00)
+    OK  связка x_ij <= y_j (значение -0.00e+00)
+    OK  ровно p пунктов: sum y = p (значение 0.00e+00)
+    OK  закрытые кандидаты не используются (значение 0.00e+00)
+    OK  цель пересчитана = цель солвера (значение 0.00e+00)
+[scale n=150 agg] LP: status=0 (optimal: найден оптимум, доказанный солвером (в пределах mip_rel_gap)); obj=0.0000; time=0.179s; nodes=None; mip_gap=None; dual_bound=None
+[scale n=150 agg] MILP: status=0 (optimal: найден оптимум, доказанный солвером (в пределах mip_rel_gap)); obj=38828.3778; time=2.786s; nodes=1; mip_gap=0.0; dual_bound=38828.37775996457
+[scale n=150 agg] проверка: all_ok=True; цель пересчитана=38828.3778; цель по ближайшему открытому=38828.3778
+    OK  границы 0<=x,y<=1 (значение 1.00e+00)
+    OK  y целочисленны (значение 4.44e-16)
+    OK  каждый клиент обслужен: sum_j x_ij = 1 (значение 6.77e-15)
+    OK  связка x_ij <= y_j (значение 0.00e+00)
+    OK  ровно p пунктов: sum y = p (значение 0.00e+00)
+    OK  закрытые кандидаты не используются (значение 0.00e+00)
+    OK  цель пересчитана = цель солвера (значение 0.00e+00)
+[bigM strong x<=y] LP: status=0 (optimal: найден оптимум, доказанный солвером (в пределах mip_rel_gap)); obj=13445.1652; time=0.006s; nodes=None; mip_gap=None; dual_bound=None
+[bigM strong x<=y] MILP: status=0 (optimal: найден оптимум, доказанный солвером (в пределах mip_rel_gap)); obj=13445.1652; time=0.017s; nodes=1; mip_gap=0.0; dual_bound=13445.16523170941
+[bigM strong x<=y] проверка: all_ok=True; цель пересчитана=13445.1652; цель по ближайшему открытому=13445.1652
+    OK  границы 0<=x,y<=1 (значение 1.00e+00)
+    OK  y целочисленны (значение 0.00e+00)
+    OK  каждый клиент обслужен: sum_j x_ij = 1 (значение 0.00e+00)
+    OK  связка x_ij <= y_j (значение -0.00e+00)
+    OK  ровно p пунктов: sum y = p (значение 0.00e+00)
+    OK  закрытые кандидаты не используются (значение 0.00e+00)
+    OK  цель пересчитана = цель солвера (значение 0.00e+00)
+[bigM agg, M=n] LP: status=0 (optimal: найден оптимум, доказанный солвером (в пределах mip_rel_gap)); obj=0.0000; time=0.004s; nodes=None; mip_gap=None; dual_bound=None
+[bigM agg, M=n] MILP: status=0 (optimal: найден оптимум, доказанный солвером (в пределах mip_rel_gap)); obj=13445.1652; time=0.040s; nodes=1; mip_gap=0.0; dual_bound=13445.16523170941
+[bigM agg, M=n] проверка: all_ok=True; цель пересчитана=13445.1652; цель по ближайшему открытому=13445.1652
+    OK  границы 0<=x,y<=1 (значение 1.00e+00)
+    OK  y целочисленны (значение 0.00e+00)
+    OK  каждый клиент обслужен: sum_j x_ij = 1 (значение 0.00e+00)
+    OK  связка x_ij <= y_j (значение 0.00e+00)
+    OK  ровно p пунктов: sum y = p (значение 0.00e+00)
+    OK  закрытые кандидаты не используются (значение 0.00e+00)
+    OK  цель пересчитана = цель солвера (значение 0.00e+00)
+[bigM agg, M=1e4] LP: status=0 (optimal: найден оптимум, доказанный солвером (в пределах mip_rel_gap)); obj=0.0000; time=0.004s; nodes=None; mip_gap=None; dual_bound=None
+[bigM agg, M=1e4] MILP: status=0 (optimal: найден оптимум, доказанный солвером (в пределах mip_rel_gap)); obj=13445.1652; time=0.039s; nodes=1; mip_gap=0.0; dual_bound=13445.16523170941
+[bigM agg, M=1e4] проверка: all_ok=True; цель пересчитана=13445.1652; цель по ближайшему открытому=13445.1652
+    OK  границы 0<=x,y<=1 (значение 1.00e+00)
+    OK  y целочисленны (значение 0.00e+00)
+    OK  каждый клиент обслужен: sum_j x_ij = 1 (значение 0.00e+00)
+    OK  связка x_ij <= y_j (значение 0.00e+00)
+    OK  ровно p пунктов: sum y = p (значение 0.00e+00)
+    OK  закрытые кандидаты не используются (значение 0.00e+00)
+    OK  цель пересчитана = цель солвера (значение 0.00e+00)
+[bigM agg, M=1e8] LP: status=0 (optimal: найден оптимум, доказанный солвером (в пределах mip_rel_gap)); obj=0.0000; time=0.004s; nodes=None; mip_gap=None; dual_bound=None
+[bigM agg, M=1e8] MILP: status=0 (optimal: найден оптимум, доказанный солвером (в пределах mip_rel_gap)); obj=13445.1652; time=0.039s; nodes=1; mip_gap=0.0; dual_bound=13445.16523170941
+[bigM agg, M=1e8] проверка: all_ok=True; цель пересчитана=13445.1652; цель по ближайшему открытому=13445.1652
+    OK  границы 0<=x,y<=1 (значение 1.00e+00)
+    OK  y целочисленны (значение 0.00e+00)
+    OK  каждый клиент обслужен: sum_j x_ij = 1 (значение 0.00e+00)
+    OK  связка x_ij <= y_j (значение 0.00e+00)
+    OK  ровно p пунктов: sum y = p (значение 0.00e+00)
+    OK  закрытые кандидаты не используются (значение 0.00e+00)
+    OK  цель пересчитана = цель солвера (значение 0.00e+00)
+Готово: results/report.md
